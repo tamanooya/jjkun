@@ -1,10 +1,10 @@
 {
   "name": "jjkun",
-  "build": 4,
-  "version": "0.4.0",
-  "bin": "fw/jjkun-b4.bin",
-  "size": 1554368,
-  "sha256": "61fef566dacb3c3e013ce9cb24a524c7bfcc5f4e06bd2de55e01d824b5b30853",
-  "published": "2026-12-23T14:47:38+08:00",
-  "notes": "第一版網路更新：OTA、簽章、自動退回、勿擾、WiFi QR code"
+  "build": 5,
+  "version": "0.5.0",
+  "bin": "fw/jjkun-b5.bin",
+  "size": 1716672,
+  "sha256": "37ac186df2ea82c9c5d64d4b2a3521007fece6c2800d90736627fcff801ddd86",
+  "published": "2026-12-23T22:21:55+08:00",
+  "notes": "v0.5：菜單點餐、泡麵計時、抽籤、真人語音叫號、節日、心情、暖簾、天氣拉麵指數、遠端訊息、狀態回報；更新改成要 HTTPS 抓到 manifest 才確認"
 }
