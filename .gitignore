@@ -1,0 +1,4 @@
+# 私鑰絕對不能進 repo
+*.pem
+*.key
+keys/

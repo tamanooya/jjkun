@@ -1,0 +1,10 @@
+{
+  "name": "jjkun",
+  "build": 4,
+  "version": "0.4.0",
+  "bin": "fw/jjkun-b4.bin",
+  "size": 1554368,
+  "sha256": "61fef566dacb3c3e013ce9cb24a524c7bfcc5f4e06bd2de55e01d824b5b30853",
+  "published": "2026-12-23T14:47:38+08:00",
+  "notes": "第一版網路更新：OTA、簽章、自動退回、勿擾、WiFi QR code"
+}

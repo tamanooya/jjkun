@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ㄐㄐ君 更新站</title><style>body{font-family:sans-serif;max-width:480px;margin:32px auto;padding:0 16px;line-height:1.6}code{background:#eee;padding:1px 4px}</style></head>
+<body><h2>ㄐㄐ君 更新站</h2><p id="v">讀取中…</p>
+<p>ㄐㄐ君 每 6 小時會來這裡看有沒有新版，有就自己更新（韌體有簽章，別人的檔案裝不進去）。</p>
+<p><a href="CHANGELOG.md">更新紀錄</a>　<a href="manifest.json">manifest.json</a></p>
+<script>fetch('manifest.json?t='+Date.now()).then(r=>r.json()).then(m=>{document.getElementById('v').innerHTML='最新版：<b>v'+m.version+'</b>（build '+m.build+'）<br>發布時間：'+m.published.replace('T',' ').slice(0,16)})
+.catch(()=>{document.getElementById('v').textContent='讀不到 manifest.json'})</script></body></html>
